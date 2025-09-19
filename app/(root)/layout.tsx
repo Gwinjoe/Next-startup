@@ -1,0 +1,11 @@
+import Navbar from "@/components/Nav";
+
+export default function Layout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <>
+      <main>
+        <Navbar />
+      </main>
+    </>
+  )
+}
